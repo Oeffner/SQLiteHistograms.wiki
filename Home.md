@@ -2,5 +2,4 @@ The motivation for this extension library grew out of my continued usage of SQLi
 
 The functionality of the extension library and some of the graphs featuring as examples here were used in these publications: 
 https://doi.org/10.1073/pnas.1701640114
-
 https://doi.org/10.1107/s2059798318004357
